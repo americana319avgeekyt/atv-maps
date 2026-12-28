@@ -31,6 +31,11 @@ const syncTownLabels = () =>
   map.getContainer().classList.toggle('labels-hidden', map.getZoom() < 10);
   map.getContainer().classList.toggle('junctions-hidden', map.getZoom() < 11);
   map.getContainer().classList.toggle('shields-hidden', map.getZoom() < 9);
+  const wScale = map.getZoom() < 9 ? 0.5 : map.getZoom() < 11 ? 0.75 : 1;
+  for (const { layer, def, props } of lineLayers) {
+    const st = lineStyle(def, props);
+    layer.setStyle({ ...st, weight: st.weight * wScale });
+  }
 map.on('zoomend', syncTownLabels); syncTownLabels();
 
 const standard = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -62,6 +67,7 @@ const records = [];           // searchable records
 const recordById = new Map();
 let selectedId = null;
 let selectionLayer = null;
+const lineLayers = [];
 let userLatLng = null;
 let browseFilter = 'all';
 for (const def of LAYERS) groups[def.id] = L.layerGroup().addTo(map);
@@ -161,6 +167,7 @@ function addFeature(def, feature, index) {
         direction: 'top', offset: [0, -24], className: 'junction-label' });
   } else {
     layer = L.geoJSON(feature, { style: () => lineStyle(def, props) });
+    lineLayers.push({ layer, def, props });
   }
   layer.bindPopup(`<strong>${esc(record.name)}</strong><br>${esc(def.kindLabel)}` +
     (props.access_classification ? `<br><small>${esc(titleCase(props.access_classification))}</small>` : '') +
@@ -394,6 +401,7 @@ $('clear-search').addEventListener('click', () => {
 
 /* ---------------- panel show/hide ---------------- */
 const panel = $('panel');
+if (window.innerWidth <= 900) panel.classList.add('hidden-panel');
 function showPanel() {
   panel.classList.remove('hidden-panel');
   $('panel-toggle').setAttribute('aria-expanded', 'true');

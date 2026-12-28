@@ -329,3 +329,37 @@ body.navigating .map-tools,body.navigating .basemap-switch{display:none}
   .nav-banner{left:50%;right:auto;transform:translateX(-50%);width:min(640px,92vw)}
   .nav-bottom{left:50%;right:auto;transform:translateX(-50%);width:min(560px,92vw)}
 }
+
+/* ---------- Mobile fix: map-first, compact, Google Maps proportions ---------- */
+.junctions-hidden .pin{transform:rotate(-45deg) scale(.48);opacity:.92}
+.labels-hidden .town-dot{transform:scale(.7)}
+@media (max-width:900px){
+  .search-card{top:10px;left:10px;width:calc(100vw - 20px);height:52px;
+    border-radius:999px;padding:4px 6px 4px 10px;gap:8px}
+  .brand-mark{width:36px;height:36px;border-radius:50%}
+  .brand-text{display:none}
+  .search-box{background:transparent}
+  .search-box input{font-size:16px;padding:8px 4px}
+  .icon-btn{width:40px;height:40px;font-size:18px}
+  .category-chips{top:72px;left:10px;max-width:calc(100vw - 20px);gap:6px}
+  .cat-chip{padding:7px 12px;font-size:13px}
+  .panel{height:64dvh;border-radius:20px 20px 0 0}
+  .panel.hidden-panel{transform:translateY(calc(100% - 62px))}
+  .sheet-handle{padding:8px 0 14px;position:relative}
+  .sheet-handle::after{content:'Explore trails';position:absolute;left:18px;top:16px;
+    font-size:15px;font-weight:600;color:#202124}
+  .panel-scroll{padding:2px 18px 24px}
+  .panel h1{font-size:21px}
+  .coverage{font-size:13px;line-height:1.5}
+  .map-tools{top:122px;right:10px;gap:8px}
+  .tool-btn{width:44px;height:44px;font-size:18px;border-radius:50%}
+  .basemap-switch{left:10px;bottom:74px}
+  .basemap-switch button{padding:7px 12px;font-size:13px}
+  .leaflet-bottom.leaflet-right{bottom:70px;right:2px}
+  .leaflet-control-attribution{font-size:9px}
+  .measure-bar{left:10px;right:10px;transform:none;bottom:132px;width:auto;
+    background:#fff;color:#202124;border-radius:16px;box-shadow:var(--shadow);
+    padding:12px 14px;font-size:14px}
+  .measure-bar button{background:var(--teal-pale);color:var(--teal-deep);font-weight:600}
+  .toast{bottom:150px}
+}
