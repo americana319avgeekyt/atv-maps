@@ -288,7 +288,7 @@ function compute() {
     ]).addTo(map);
     map.fitBounds(L.latLngBounds(route.pts), { padding: [50, 50] });
     const t = timeRange(route.mi, mode);
-    const hazards = records.filter(r => r.layerId === 'closures' &&
+    const hazards = records.filter(r => r.layerId === 'closures' && r.props.access_status === 'blocked' &&
       route.pts.some(pt => haversineMi(pt, r.center) < 0.1));
     const hazardHtml = hazards.length
       ? `<p class="dir-warn">⚠ Reported blocked on this route: ${hazards.map(h =>
