@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#497A8B">
+  <meta name="description" content="ATV Maps — a Northern Maine trail-mapping platform with documented ATV, snowmobile-reference, shared-trail, junction, town, and closure layers.">
+  <title>ATV Maps · Northern Maine Trails</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="map" role="application" aria-label="Interactive map of Northern Maine"></div>
+
+  <!-- Floating search card (Google Maps-style layout, original ATV Maps branding) -->
+  <header class="search-card" aria-label="Search and map controls">
+    <a class="brand" href="./" aria-label="ATV Maps home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M12 21s-6.5-5.1-6.5-10A6.5 6.5 0 0 1 12 4.5 6.5 6.5 0 0 1 18.5 11C18.5 15.9 12 21 12 21Z" fill="#fff"/><path d="M8.2 13.2 10.4 8l1.6 3 1.2-1.8 2.6 4" stroke="#2F5563" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span class="brand-text">ATV&nbsp;Maps</span>
+    </a>
+    <div class="search-box">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input id="search" type="search" placeholder="Search ATV Maps"
+             autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false"
+             aria-controls="suggestions" aria-label="Search towns, trails, junctions, or destinations">
+      <button id="clear-search" class="clear-btn" aria-label="Clear search" hidden>×</button>
+      <ul id="suggestions" class="suggestions" role="listbox" hidden></ul>
+    </div>
+    <button id="panel-toggle" class="icon-btn" aria-label="Toggle information panel" aria-expanded="true" title="Information panel">☰</button>
+  </header>
+
+  <nav class="category-chips" aria-label="Quick layer filters">
+    <button data-chip-layer="atv" class="cat-chip selected"><span class="dot" style="background:#497A8B"></span>ATV trails</button>
+    <button data-chip-layer="snow" class="cat-chip selected"><span class="dot" style="background:#1a73e8"></span>Snowmobile</button>
+    <button data-chip-layer="shared" class="cat-chip selected"><span class="dot" style="background:#9334e6"></span>Shared</button>
+    <button data-chip-layer="junctions" class="cat-chip selected"><span class="dot" style="background:#d93025"></span>Junctions</button>
+    <button data-chip-layer="towns" class="cat-chip selected"><span class="dot" style="background:#3c4043"></span>Towns</button>
+  </nav>
+
+  <div class="basemap-switch" role="group" aria-label="Basemap">
+    <button id="basemap-standard" class="selected" aria-pressed="true">Map</button>
+    <button id="basemap-satellite" aria-pressed="false">Satellite</button>
+  </div>
+
+  <div class="map-tools" role="group" aria-label="Map tools">
+    <button id="locate" class="tool-btn" title="Show my location" aria-label="Show my location">◎</button>
+    <button id="measure" class="tool-btn" title="Measure distance" aria-label="Measure distance" aria-pressed="false">📏</button>
+    <button id="reset-view" class="tool-btn" title="Reset to Northern Maine view" aria-label="Reset view">⌂</button>
+  </div>
+
+  <div id="measure-bar" class="measure-bar" hidden>
+    <span id="measure-text">Tap the map to add measure points.</span>
+    <button id="measure-undo">Undo</button>
+    <button id="measure-clear">Clear</button>
+    <button id="measure-done">Done</button>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Expandable information sidebar / mobile bottom sheet -->
+  <aside id="panel" class="panel" aria-label="Trail information">
+    <button id="sheet-handle" class="sheet-handle" aria-label="Expand or collapse panel"><span></span></button>
+    <div class="panel-scroll">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">Northern Maine</p>
+          <h1>Explore trails</h1>
+          <p class="coverage">Planning coverage: <strong>Fort Kent</strong> (north) · <strong>Macwahoc</strong> (east) ·
+             <strong>Millinocket</strong> (west) · <strong>Houlton</strong> region (south).
+             A planning area, not a legal boundary.</p>
+        </div>
+        <span id="data-status" class="status-pill loading">Loading data…</span>
+      </div>
+
+      <div id="data-errors" class="data-errors" hidden></div>
+
+      <section aria-labelledby="layers-heading">
+        <h2 id="layers-heading">Map layers</h2>
+        <div id="layer-list" class="layer-list"></div>
+        <p id="network-stats" class="network-stats"></p>
+        <p class="fine-print">An empty layer means <em>no verified records are loaded yet</em> — not that no trails exist.
+           A snowmobile trail is never shown as an ATV trail without independent verification of ATV access.</p>
+      </section>
+
+      <section id="details" class="details" aria-labelledby="details-heading" hidden>
+        <div class="details-head">
+          <h2 id="details-heading">Details</h2>
+          <button id="details-close" class="clear-btn" aria-label="Close details">×</button>
+        </div>
+        <div id="details-body"></div>
+      </section>
+
+      <section aria-labelledby="browse-heading">
+        <h2 id="browse-heading">Browse documented records</h2>
+        <div class="chips" id="browse-chips" role="group" aria-label="Filter records">
+          <button data-filter="all" class="chip selected">All</button>
+          <button data-filter="towns" class="chip">Towns</button>
+          <button data-filter="junctions" class="chip">Junctions</button>
+          <button data-filter="trails" class="chip">Trails</button>
+          <button data-filter="closures" class="chip">Closures</button>
+        </div>
+        <div id="record-list" class="record-list"><p class="muted">Loading records…</p></div>
+      </section>
+
+      <footer class="panel-footer">
+        <p><strong>Before you ride:</strong> trail access, permissions, and closures change.
+           Verify current status with the local club, municipality, landowner, or Maine state sources.
+           ATV Maps only publishes what its records document — unverified routes are labelled, never guessed.</p>
+        <p class="fine-print">Trail data: Maine statewide ATV &amp; snowmobile club layers and Maine Trail Finder compiled trails (public ArcGIS layers, Center for Community GIS), clipped to the planning coverage. Junctions: Northern Maine Snowmobile Trails 2026–2027 map. Basemaps: © OpenStreetMap contributors · Satellite: Esri World Imagery (Powered by Esri).
+           Road directions open in OpenStreetMap and are <em>not</em> trail routing.</p>
+      </footer>
+    </div>
+  </aside>
+
+  <noscript><div class="noscript">ATV Maps needs JavaScript enabled to load the interactive map and trail data.</div></noscript>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js"></script>
+  <script src="nav.js"></script>
+  <!-- Directions planner + turn-by-turn navigation (nav.js) -->
+  <section id="directions-card" class="directions-card" hidden aria-label="Directions"></section>
+  <div id="nav-ui" class="nav-ui" hidden>
+    <div class="nav-banner">
+      <div id="nav-arrow" class="nav-arrow" aria-hidden="true">➤</div>
+      <div class="nav-banner-text">
+        <div id="nav-instruction">Start</div>
+        <div id="nav-sub"></div>
+      </div>
+    </div>
+    <div class="nav-side">
+      <button id="nav-overview" title="Route overview" aria-label="Route overview">⌖</button>
+      <button id="nav-voice" title="Voice guidance" aria-label="Toggle voice guidance" aria-pressed="true">🔊</button>
+      <button id="nav-report" title="Report a problem" aria-label="Report a problem">💬</button>
+    </div>
+    <div class="nav-bottom">
+      <div><strong id="nav-eta">–</strong><span>arrival</span></div>
+      <div><strong id="nav-min">–</strong><span>min</span></div>
+      <div><strong id="nav-mi">–</strong><span>mi</span></div>
+      <button id="nav-end" aria-label="End navigation">✕</button>
+    </div>
+  </div>
+</body>
+</html>

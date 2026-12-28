@@ -1,0 +1,6 @@
+{
+  "type": "FeatureCollection",
+  "name": "ATV Maps \u2014 closures and restrictions",
+  "description": "Documented closures/restrictions only, with source and dates. Intentionally empty: no closure is published without a documented source. Empty does NOT guarantee everything is open.",
+  "features": []
+}
