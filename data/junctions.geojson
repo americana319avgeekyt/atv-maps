@@ -1,1 +1,1051 @@
-{"type":"FeatureCollection","name":"ATV Maps \u2014 trail junctions","description":"ITS snowmobile junctions (AK/PT) inside the planning coverage. Snowmobile reference only \u2014 not ATV-access confirmation.","generated":"2026-12-28","segment_count":40,"mapped_miles_in_coverage":0.0,"features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.409661,45.871808]},"properties":{"id":"AK1","name":"AK1 junction","route_id":"AK1","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.359283,45.585447]},"properties":{"id":"AK2","name":"AK2 junction","route_id":"AK2","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-67.840783,46.270828]},"properties":{"id":"AK3","name":"AK3 junction","route_id":"AK3","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-67.9776,46.007547]},"properties":{"id":"AK4","name":"AK4 junction","route_id":"AK4","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-67.849722,46.2403]},"properties":{"id":"AK5","name":"AK5 junction","route_id":"AK5","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.2902,46.021983]},"properties":{"id":"AK6","name":"AK6 junction","route_id":"AK6","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.393753,46.624881]},"properties":{"id":"AK7","name":"AK7 junction","route_id":"AK7","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.189747,46.531956]},"properties":{"id":"AK8","name":"AK8 junction","route_id":"AK8","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-67.887564,46.532939]},"properties":{"id":"AK9","name":"AK9 junction","route_id":"AK9","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.149881,46.740861]},"properties":{"id":"AK10","name":"AK10 junction","route_id":"AK10","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-67.889497,46.534208]},"properties":{"id":"AK11","name":"AK11 junction","route_id":"AK11","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.157697,46.782997]},"properties":{"id":"AK12","name":"AK12 junction","route_id":"AK12","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.332269,46.657311]},"properties":{"id":"AK13","name":"AK13 junction","route_id":"AK13","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.1511,46.795103]},"properties":{"id":"AK14","name":"AK14 junction","route_id":"AK14","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.46125,46.760058]},"properties":{"id":"AK15","name":"AK15 junction","route_id":"AK15","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.228275,46.863647]},"properties":{"id":"AK16","name":"AK16 junction","route_id":"AK16","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-67.983108,46.69595]},"properties":{"id":"AK17","name":"AK17 junction","route_id":"AK17","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.232811,46.866447]},"properties":{"id":"AK18","name":"AK18 junction","route_id":"AK18","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.045253,46.735578]},"properties":{"id":"AK19","name":"AK19 junction","route_id":"AK19","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-67.840486,46.776903]},"properties":{"id":"AK20","name":"AK20 junction","route_id":"AK20","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.062622,46.865586]},"properties":{"id":"AK21","name":"AK21 junction","route_id":"AK21","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-67.972258,46.69815]},"properties":{"id":"AK22","name":"AK22 junction","route_id":"AK22","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.024875,46.899228]},"properties":{"id":"AK23","name":"AK23 junction","route_id":"AK23","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-67.867303,46.743811]},"properties":{"id":"AK24","name":"AK24 junction","route_id":"AK24","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-67.885778,46.878808]},"properties":{"id":"AK25","name":"AK25 junction","route_id":"AK25","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.169089,47.029936]},"properties":{"id":"AK26","name":"AK26 junction","route_id":"AK26","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.666042,46.968997]},"properties":{"id":"AK27","name":"AK27 junction","route_id":"AK27","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.146869,47.046708]},"properties":{"id":"AK29","name":"AK29 junction","route_id":"AK29","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-67.956425,47.158861]},"properties":{"id":"AK33","name":"AK33 junction","route_id":"AK33","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.649067,47.231603]},"properties":{"id":"AK35","name":"AK35 junction","route_id":"AK35","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.316603,47.290089]},"properties":{"id":"AK37","name":"AK37 junction","route_id":"AK37","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.32505,47.33016]},"properties":{"id":"AK39","name":"AK-39 junction","route_id":"AK-39","route_refs":["ITS 81","ITS 83"],"destinations":["Madawaska","Grand Isle","Van Buren","St. Agatha","Fort Kent"],"description":"Coordinates supplied for a photographed snowmobile trail sign. Sign indicates ITS 81 straight and ITS 83 right, with destinations including Madawaska, Grand Isle, Van Buren, St. Agatha, and Fort Kent. The 2026\u20132027 regional map lists AK39 within about 70 ft of this point.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Project record supplied by the ATV Maps owner (photographed ITS 81 / ITS 83 sign), corroborated by the Northern Maine Snowmobile Trails 2026\u20132027 junction table.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.712569,45.801975]},"properties":{"id":"PT11","name":"PT 11 junction","route_id":"PT 11","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.624156,45.861094]},"properties":{"id":"PT13","name":"PT 13 junction","route_id":"PT 13","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.603828,45.880692]},"properties":{"id":"PT14","name":"PT 14 junction","route_id":"PT 14","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.432461,45.897108]},"properties":{"id":"PT15","name":"PT 15 junction","route_id":"PT 15","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.665772,46.027928]},"properties":{"id":"PT16","name":"PT 16 junction","route_id":"PT 16","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.547475,46.141772]},"properties":{"id":"PT18","name":"PT 18 junction","route_id":"PT 18","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.467719,46.023842]},"properties":{"id":"PT21","name":"PT 21 junction","route_id":"PT 21","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-68.457519,46.363569]},"properties":{"id":"PT23","name":"PT 23 junction","route_id":"PT 23","route_refs":[],"destinations":[],"description":"ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.","access_classification":"snowmobile-reference","access_status":"unknown","seasonal_restrictions":"Winter snowmobile junction \u2014 ATV access not implied.","closure_info":null,"source":"Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.","verified_date":null,"notes":"Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."}}]}
+{
+ "type": "FeatureCollection",
+ "name": "ATV Maps \u2014 trail junctions",
+ "description": "ITS snowmobile junctions (AK/PT) inside the planning coverage. Snowmobile reference only \u2014 not ATV-access confirmation.",
+ "generated": "2026-12-28",
+ "segment_count": 40,
+ "mapped_miles_in_coverage": 0.0,
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.409661,
+     45.871808
+    ]
+   },
+   "properties": {
+    "id": "AK1",
+    "name": "AK1 junction",
+    "route_id": "AK1",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.359283,
+     45.585447
+    ]
+   },
+   "properties": {
+    "id": "AK2",
+    "name": "AK2 junction",
+    "route_id": "AK2",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -67.840783,
+     46.270828
+    ]
+   },
+   "properties": {
+    "id": "AK3",
+    "name": "AK3 junction",
+    "route_id": "AK3",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -67.9776,
+     46.007547
+    ]
+   },
+   "properties": {
+    "id": "AK4",
+    "name": "AK4 junction",
+    "route_id": "AK4",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -67.849722,
+     46.2403
+    ]
+   },
+   "properties": {
+    "id": "AK5",
+    "name": "AK5 junction",
+    "route_id": "AK5",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.2902,
+     46.021983
+    ]
+   },
+   "properties": {
+    "id": "AK6",
+    "name": "AK6 junction",
+    "route_id": "AK6",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.393753,
+     46.624881
+    ]
+   },
+   "properties": {
+    "id": "AK7",
+    "name": "AK7 junction",
+    "route_id": "AK7",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.189747,
+     46.531956
+    ]
+   },
+   "properties": {
+    "id": "AK8",
+    "name": "AK8 junction",
+    "route_id": "AK8",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -67.887564,
+     46.532939
+    ]
+   },
+   "properties": {
+    "id": "AK9",
+    "name": "AK9 junction",
+    "route_id": "AK9",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.149881,
+     46.740861
+    ]
+   },
+   "properties": {
+    "id": "AK10",
+    "name": "AK10 junction",
+    "route_id": "AK10",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -67.889497,
+     46.534208
+    ]
+   },
+   "properties": {
+    "id": "AK11",
+    "name": "AK11 junction",
+    "route_id": "AK11",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.157697,
+     46.782997
+    ]
+   },
+   "properties": {
+    "id": "AK12",
+    "name": "AK12 junction",
+    "route_id": "AK12",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.332269,
+     46.657311
+    ]
+   },
+   "properties": {
+    "id": "AK13",
+    "name": "AK13 junction",
+    "route_id": "AK13",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.1511,
+     46.795103
+    ]
+   },
+   "properties": {
+    "id": "AK14",
+    "name": "AK14 junction",
+    "route_id": "AK14",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.46125,
+     46.760058
+    ]
+   },
+   "properties": {
+    "id": "AK15",
+    "name": "AK15 junction",
+    "route_id": "AK15",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.228275,
+     46.863647
+    ]
+   },
+   "properties": {
+    "id": "AK16",
+    "name": "AK16 junction",
+    "route_id": "AK16",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -67.983108,
+     46.69595
+    ]
+   },
+   "properties": {
+    "id": "AK17",
+    "name": "AK17 junction",
+    "route_id": "AK17",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.232811,
+     46.866447
+    ]
+   },
+   "properties": {
+    "id": "AK18",
+    "name": "AK18 junction",
+    "route_id": "AK18",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.045253,
+     46.735578
+    ]
+   },
+   "properties": {
+    "id": "AK19",
+    "name": "AK19 junction",
+    "route_id": "AK19",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -67.840486,
+     46.776903
+    ]
+   },
+   "properties": {
+    "id": "AK20",
+    "name": "AK20 junction",
+    "route_id": "AK20",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.062622,
+     46.865586
+    ]
+   },
+   "properties": {
+    "id": "AK21",
+    "name": "AK21 junction",
+    "route_id": "AK21",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -67.972258,
+     46.69815
+    ]
+   },
+   "properties": {
+    "id": "AK22",
+    "name": "AK22 junction",
+    "route_id": "AK22",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.024875,
+     46.899228
+    ]
+   },
+   "properties": {
+    "id": "AK23",
+    "name": "AK23 junction",
+    "route_id": "AK23",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -67.867303,
+     46.743811
+    ]
+   },
+   "properties": {
+    "id": "AK24",
+    "name": "AK24 junction",
+    "route_id": "AK24",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -67.885778,
+     46.878808
+    ]
+   },
+   "properties": {
+    "id": "AK25",
+    "name": "AK25 junction",
+    "route_id": "AK25",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.169089,
+     47.029936
+    ]
+   },
+   "properties": {
+    "id": "AK26",
+    "name": "AK26 junction",
+    "route_id": "AK26",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.666042,
+     46.968997
+    ]
+   },
+   "properties": {
+    "id": "AK27",
+    "name": "AK27 junction",
+    "route_id": "AK27",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.146869,
+     47.046708
+    ]
+   },
+   "properties": {
+    "id": "AK29",
+    "name": "AK29 junction",
+    "route_id": "AK29",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -67.956425,
+     47.158861
+    ]
+   },
+   "properties": {
+    "id": "AK33",
+    "name": "AK33 junction",
+    "route_id": "AK33",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.649067,
+     47.231603
+    ]
+   },
+   "properties": {
+    "id": "AK35",
+    "name": "AK35 junction",
+    "route_id": "AK35",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.316603,
+     47.290089
+    ]
+   },
+   "properties": {
+    "id": "AK37",
+    "name": "AK37 junction",
+    "route_id": "AK37",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.32505,
+     47.33016
+    ]
+   },
+   "properties": {
+    "id": "AK39",
+    "name": "AK-39 junction",
+    "route_id": "AK-39",
+    "route_refs": [
+     "ITS 81",
+     "ITS 83"
+    ],
+    "destinations": [
+     "Madawaska",
+     "Grand Isle",
+     "Van Buren",
+     "St. Agatha",
+     "Fort Kent"
+    ],
+    "description": "Coordinates supplied for a photographed snowmobile trail sign. Sign indicates ITS 81 straight and ITS 83 right, with destinations including Madawaska, Grand Isle, Van Buren, St. Agatha, and Fort Kent. The 2026\u20132027 regional map lists AK39 within about 70 ft of this point.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Project record supplied by the ATV Maps owner (photographed ITS 81 / ITS 83 sign), corroborated by the Northern Maine Snowmobile Trails 2026\u20132027 junction table.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.712569,
+     45.801975
+    ]
+   },
+   "properties": {
+    "id": "PT11",
+    "name": "PT 11 junction",
+    "route_id": "PT 11",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.624156,
+     45.861094
+    ]
+   },
+   "properties": {
+    "id": "PT13",
+    "name": "PT 13 junction",
+    "route_id": "PT 13",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.603828,
+     45.880692
+    ]
+   },
+   "properties": {
+    "id": "PT14",
+    "name": "PT 14 junction",
+    "route_id": "PT 14",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.432461,
+     45.897108
+    ]
+   },
+   "properties": {
+    "id": "PT15",
+    "name": "PT 15 junction",
+    "route_id": "PT 15",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.665772,
+     46.027928
+    ]
+   },
+   "properties": {
+    "id": "PT16",
+    "name": "PT 16 junction",
+    "route_id": "PT 16",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.547475,
+     46.141772
+    ]
+   },
+   "properties": {
+    "id": "PT18",
+    "name": "PT 18 junction",
+    "route_id": "PT 18",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.467719,
+     46.023842
+    ]
+   },
+   "properties": {
+    "id": "PT21",
+    "name": "PT 21 junction",
+    "route_id": "PT 21",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.457519,
+     46.363569
+    ]
+   },
+   "properties": {
+    "id": "PT23",
+    "name": "PT 23 junction",
+    "route_id": "PT 23",
+    "route_refs": [],
+    "destinations": [],
+    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
+    "verified_date": null,
+    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.29061,
+     47.28216
+    ]
+   },
+   "properties": {
+    "id": "SIGN-ITS81-MADAWASKA-SC",
+    "name": "ITS 81 sign \u2014 Madawaska Snowmobile Club",
+    "route_id": "ITS 81",
+    "route_refs": [
+     "ITS 81"
+    ],
+    "destinations": [
+     "Grand Isle (11 mi)",
+     "Van Buren (27 mi)",
+     "Madawaska (6 mi)"
+    ],
+    "description": "Field-photographed Madawaska Snowmobile Club sign on ITS 81 (north/south), listing Grand Isle 11, Van Buren 27, and Madawaska 6 as read from the photo. Coordinates supplied with the photo. About 1.3 mi from AK37 junction and on the mapped Madawaska Snowmobile Club trail.",
+    "access_classification": "snowmobile-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile sign \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Field photo and coordinates supplied by the ATV Maps owner, Dec 28, 2026.",
+    "verified_date": "2026-12-28",
+    "notes": "Snowmobile-reference sign only \u2014 not an ATV-access confirmation. Distances transcribed from the sign photo."
+   }
+  }
+ ],
+ "feature_count": 41
+}

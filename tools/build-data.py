@@ -283,6 +283,7 @@ def main():
           'Trails flagged for BOTH ATV and snowmobile use in Maine Trail Finder '
           'compiled data. Verify current dual-use status before riding.', shared)
 
+    FIELD_SIGNS = [{'type': 'Feature', 'geometry': {'type': 'Point', 'coordinates': [-68.29061, 47.28216]}, 'properties': {'id': 'SIGN-ITS81-MADAWASKA-SC', 'name': 'ITS 81 sign — Madawaska Snowmobile Club', 'route_id': 'ITS 81', 'route_refs': ['ITS 81'], 'destinations': ['Grand Isle (11 mi)', 'Van Buren (27 mi)', 'Madawaska (6 mi)'], 'description': 'Field-photographed Madawaska Snowmobile Club sign on ITS 81 (north/south), listing Grand Isle 11, Van Buren 27, and Madawaska 6 as read from the photo. Coordinates supplied with the photo. About 1.3 mi from AK37 junction and on the mapped Madawaska Snowmobile Club trail.', 'access_classification': 'snowmobile-reference', 'access_status': 'unknown', 'seasonal_restrictions': 'Winter snowmobile sign — ATV access not implied.', 'closure_info': None, 'source': 'Field photo and coordinates supplied by the ATV Maps owner, Dec 28, 2026.', 'verified_date': '2026-12-28', 'notes': 'Snowmobile-reference sign only — not an ATV-access confirmation. Distances transcribed from the sign photo.'}}]
     junctions = []
     for jid, (la_d, la_m, la_s, lo_d, lo_m, lo_s) in JUNCTIONS_DMS.items():
         lat, lng = dms(la_d, la_m, la_s), dms(lo_d, lo_m, lo_s, -1)
@@ -327,6 +328,7 @@ def main():
                           'geometry': {'type': 'Point',
                                        'coordinates': [round(lng, 6), round(lat, 6)]},
                           'properties': props})
+    junctions.extend(FIELD_SIGNS)
     write('junctions.geojson', 'ATV Maps — trail junctions',
           'ITS snowmobile junctions (AK/PT) inside the planning coverage. '
           'Snowmobile reference only — not ATV-access confirmation.', junctions)
