@@ -29,7 +29,34 @@
     "verified_date": "2026-12-28",
     "notes": "First documented closure record: reported, clearing, and cleared all on Dec 28, 2026."
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.27014,
+     47.30817
+    ]
+   },
+   "properties": {
+    "id": "CLOSURE-TREE-20261228-2",
+    "name": "Cleared \u2014 tree moved off trail near ITS 81",
+    "route_id": "ITS 81",
+    "route_refs": [
+     "ITS 81"
+    ],
+    "destinations": [],
+    "description": "Field video Dec 28, 2026: a tree/brush blocked passage near a gate about 0.7 mi beyond the first ITS 81 tree cleared the same day. Owen's crew moved it out of the way and confirmed access. Point is about 0.3 mi from the mapped ITS 81 line.",
+    "access_classification": "closure",
+    "access_status": "cleared",
+    "seasonal_restrictions": "Was blocked Dec 28, 2026; cleared the same day.",
+    "closure_info": "Tree blocking passage, reported and moved clear Dec 28, 2026 by Owen's crew.",
+    "source": "Field video and coordinates supplied by the ATV Maps owner, Dec 28, 2026.",
+    "verified_date": "2026-12-28",
+    "notes": "Second tree cleared by the crew on Dec 28, 2026."
+   }
   }
  ],
- "feature_count": 1
+ "feature_count": 2
 }
