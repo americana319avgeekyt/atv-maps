@@ -288,11 +288,18 @@ function compute() {
     ]).addTo(map);
     map.fitBounds(L.latLngBounds(route.pts), { padding: [50, 50] });
     const t = timeRange(route.mi, mode);
+    const hazards = records.filter(r => r.layerId === 'closures' &&
+      route.pts.some(pt => haversineMi(pt, r.center) < 0.1));
+    const hazardHtml = hazards.length
+      ? `<p class="dir-warn">⚠ Reported blocked on this route: ${hazards.map(h =>
+          `<strong>${esc(h.name)}</strong> (${esc(h.props.verified_date || 'date unknown')})`).join(', ')}.
+          Do not ride through until it's reported clear.</p>` : '';
     box.innerHTML = `
       <div class="dir-summary">
         <strong>${fmtMin(t.typical)}</strong>
         <span>(${fmtMin(t.low)}–${fmtMin(t.high)}) · ${route.mi.toFixed(1)} mi via trails</span>
       </div>
+      ${hazardHtml}
       <p class="dir-note">Estimate only — actual time depends on trail conditions,
         stops, and speed. Live navigation re-estimates arrival from your real GPS speed.
         ${route.startGapMi > 0.1 ? `Start point is ${route.startGapMi.toFixed(1)} mi from the nearest mapped trail. ` : ''}
