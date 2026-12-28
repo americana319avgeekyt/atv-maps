@@ -14,7 +14,7 @@
    },
    "properties": {
     "id": "CLOSURE-ITS81-TREE-20261228",
-    "name": "Trail blocked \u2014 tree down on ITS 81",
+    "name": "Cleared \u2014 tree removed on ITS 81",
     "route_id": "ITS 81",
     "route_refs": [
      "ITS 81"
@@ -22,12 +22,12 @@
     "destinations": [],
     "description": "Field photo Dec 28, 2026: a fallen tree lies across the trail with brush blocking passage, a metal gate is down at the trail entrance, and a POSTED sign is visible on a tree. Point is on the mapped ITS 81 (Madawaska) line, about 1.4 mi north of the ITS 81 Madawaska Snowmobile Club sign.",
     "access_classification": "closure",
-    "access_status": "blocked",
-    "seasonal_restrictions": "Blocked as photographed Dec 28, 2026 \u2014 status may change after clearing. Posted sign present; respect landowner posting.",
-    "closure_info": "Fallen tree and brush across trail; gate down; POSTED sign. Reported Dec 28, 2026 \u2014 clearing in progress the same day (winch). No clearing confirmation yet.",
+    "access_status": "cleared",
+    "seasonal_restrictions": "Was blocked Dec 28, 2026; cleared the same day. POSTED sign present at the site \u2014 respect landowner posting.",
+    "closure_info": "Fallen tree blocked ITS 81 on Dec 28, 2026. Owen and crew winched it clear the same day and confirmed access restored. Gate was down and a POSTED sign is present.",
     "source": "Field photo and coordinates supplied by the ATV Maps owner, Dec 28, 2026.",
     "verified_date": "2026-12-28",
-    "notes": "First documented closure record. Clearing underway Dec 28, 2026. Do not route through until a clearing report is recorded."
+    "notes": "First documented closure record: reported, clearing, and cleared all on Dec 28, 2026."
    }
   }
  ],
