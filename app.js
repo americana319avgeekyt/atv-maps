@@ -27,7 +27,8 @@ const map = L.map('map', { zoomControl: false, attributionControl: true,
 L.control.zoom({ position: 'bottomright' }).addTo(map);
 L.control.scale({ position: 'bottomleft', imperial: true, metric: true }).addTo(map);
 /* Town labels only once zoomed in enough to read them without clutter. */
-const syncTownLabels = () =>
+const lineLayers = [];
+const syncTownLabels = () => {
   map.getContainer().classList.toggle('labels-hidden', map.getZoom() < 10);
   map.getContainer().classList.toggle('junctions-hidden', map.getZoom() < 11);
   map.getContainer().classList.toggle('shields-hidden', map.getZoom() < 9);
@@ -36,6 +37,7 @@ const syncTownLabels = () =>
     const st = lineStyle(def, props);
     layer.setStyle({ ...st, weight: st.weight * wScale });
   }
+};
 map.on('zoomend', syncTownLabels); syncTownLabels();
 
 const standard = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -67,7 +69,6 @@ const records = [];           // searchable records
 const recordById = new Map();
 let selectedId = null;
 let selectionLayer = null;
-const lineLayers = [];
 let userLatLng = null;
 let browseFilter = 'all';
 for (const def of LAYERS) groups[def.id] = L.layerGroup().addTo(map);
