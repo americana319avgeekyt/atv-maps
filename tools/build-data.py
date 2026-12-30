@@ -328,6 +328,9 @@ def main():
                           'geometry': {'type': 'Point',
                                        'coordinates': [round(lng, 6), round(lat, 6)]},
                           'properties': props})
+    for _f in junctions:
+        if _f['properties']['id']=='AK37':
+            _f['properties'].update({'name':'AK-37 junction','route_id':'AK-37','route_refs':['ITS 85','ITS 83'],'destinations':['Madawaska (5 mi)','St. Agatha (5 mi)'],'description':'Field-photographed Dec 30, 2026 at Airport Ave, Madawaska. Sign reads: AK-37, ITS 85 ends, ITS 83 N, ITS 83 S, Madawaska 5, St. Agatha 5. Below it: Now Entering Madawaska Snowmobile Club Trail System.','source':'Northern Maine Snowmobile Trails 2026-2027 junction table; field photo Dec 30, 2026.','verified_date':'2026-12-30','notes':'Snowmobile-reference junction only - not an ATV-access confirmation.'})
     junctions.extend(FIELD_SIGNS)
     write('junctions.geojson', 'ATV Maps — trail junctions',
           'ITS snowmobile junctions (AK/PT) inside the planning coverage. '

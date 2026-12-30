@@ -767,18 +767,24 @@
    },
    "properties": {
     "id": "AK37",
-    "name": "AK37 junction",
-    "route_id": "AK37",
-    "route_refs": [],
-    "destinations": [],
-    "description": "ITS snowmobile junction from the Northern Maine Snowmobile Trails 2026\u20132027 map junction table.",
+    "name": "AK-37 junction",
+    "route_id": "AK-37",
+    "route_refs": [
+     "ITS 85",
+     "ITS 83"
+    ],
+    "destinations": [
+     "Madawaska (5 mi)",
+     "St. Agatha (5 mi)"
+    ],
+    "description": "Field-photographed Dec 30, 2026 at Airport Ave, Madawaska. Sign reads: AK-37, ITS 85 ends, ITS 83 N, ITS 83 S, Madawaska 5, St. Agatha 5. Below it: Now Entering Madawaska Snowmobile Club Trail System. A Gas-Oil-Convenience sign stands beside it.",
     "access_classification": "snowmobile-reference",
     "access_status": "unknown",
     "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
     "closure_info": null,
-    "source": "Northern Maine Snowmobile Trails 2026\u20132027 (Association of Aroostook Chamber of Commerce Executives), ITS Junction Coordinates table, WGS84.",
-    "verified_date": null,
-    "notes": "Junctions may move during the season due to trail relocations. Not an ATV-access confirmation."
+    "source": "Northern Maine Snowmobile Trails 2026-2027 junction table; field photo Dec 30, 2026 (sign matches Sep 2024 Street View at 64 Airport Ave).",
+    "verified_date": "2026-12-30",
+    "notes": "Snowmobile-reference junction only \u2014 not an ATV-access confirmation. Junctions may move during the season."
    }
   },
   {
