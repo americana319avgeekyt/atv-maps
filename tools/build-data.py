@@ -11,7 +11,7 @@ Sources (public ArcGIS FeatureServices hosted by Center for Community GIS):
                       (used for verified shared ATV+snowmobile trails and
                       named motorized trails not in the club layers)
 
-Everything is clipped to the Northern Maine planning bbox, simplified to
+Everything is clipped to the whole-state Maine bbox, simplified to
 ~8 m, and stamped with source/access metadata. Nothing is invented: a
 segment is only in the ATV layer if a source layer documents ATV use, and
 snowmobile segments are never relabelled as ATV access.
@@ -19,7 +19,7 @@ snowmobile segments are never relabelled as ATV access.
 import json, math, urllib.parse, urllib.request, datetime, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-BBOX = (-68.92, 45.48, -67.68, 47.46)  # minLng, minLat, maxLng, maxLat
+BBOX = (-71.10, 43.00, -66.90, 47.50)  # whole state of Maine: minLng, minLat, maxLng, maxLat
 BASE = 'https://services6.arcgis.com/iTw6xOy3Bqmh62rs/arcgis/rest/services/'
 TODAY = datetime.date.today().isoformat()
 
@@ -163,14 +163,11 @@ def epoch_date(v):
 def slug(s):
     return re.sub(r'[^a-z0-9]+', '-', (s or '').lower()).strip('-')[:60] or 'trail'
 
-SRC_ATV = ('Maine statewide ATV trail layer (Maine Bureau of Parks and Lands '
-           'ATV program club data), public ArcGIS layer hosted by Center for '
-           f'Community GIS; retrieved {TODAY}. Segment source/club as recorded.')
-SRC_SNOW = ('Maine statewide snowmobile trail layer (Maine Bureau of Parks and '
-            'Lands / Maine Snowmobile Association club data), public ArcGIS '
-            f'layer hosted by Center for Community GIS; retrieved {TODAY}.')
-SRC_MTF = ('Maine Trail Finder compiled trails layer (Center for Community '
-           f'GIS), public ArcGIS layer; retrieved {TODAY}.')
+# Short per-record citations (full source description in README/DATA.md and
+# each file's collection description) — repeated verbatim on ~5,000 records.
+SRC_ATV = f'Maine statewide ATV club layer (BPL ATV program via Center for Community GIS), retrieved {TODAY}.'
+SRC_SNOW = f'Maine statewide snowmobile/ITS club layer (BPL/MSA via Center for Community GIS), retrieved {TODAY}.'
+SRC_MTF = f'Maine Trail Finder compiled trails (Center for Community GIS), retrieved {TODAY}.'
 
 def club_feature(f, kind):
     p, geom = f['properties'], clean_geometry(f.get('geometry'))
@@ -201,15 +198,14 @@ def club_feature(f, kind):
                         + (f' Source note: {comment}.' if comment and kind == 'atv' else '')),
         'access_classification': 'atv-documented' if kind == 'atv' else 'snowmobile-reference',
         'access_status': 'unknown',
-        'seasonal_restrictions': ('Seasonal — verify current opening/closing with the club.'
+        'seasonal_restrictions': ('Seasonal — verify opening/closing with the club.'
                                   if kind == 'atv' else
-                                  'Winter snowmobile route — summer ATV use is not implied.'),
+                                  'Winter snowmobile route — ATV use not implied.'),
         'closure_info': None,
         'source': (SRC_ATV if kind == 'atv' else SRC_SNOW)
                   + (f" Recorded source: {clean(p.get('SOURCE'))}." if clean(p.get('SOURCE')) else ''),
         'verified_date': epoch_date(p.get('DATE')),
-        'notes': ('Trail status can change with timber harvests, weather, and '
-                  'landowner requests — check with the local club before riding.'),
+        'notes': 'Status can change (harvests, weather, landowners) — check with the local club.',
         'club': club,
         'comment': comment,
     }
@@ -273,12 +269,26 @@ def main():
 
     write('atv-trails.geojson', 'ATV Maps — ATV trails',
           'Every ATV trail segment in the Maine statewide ATV club layer plus '
-          'ATV-flagged Maine Trail Finder trails inside the planning coverage. '
+          'ATV-flagged Maine Trail Finder trails statewide in Maine. '
           'Documented ATV use only; status/season must be verified with clubs.', atv)
-    write('snowmobile-trails.geojson', 'ATV Maps — snowmobile reference trails',
-          'Every snowmobile segment in the Maine statewide snowmobile/ITS club '
-          'layer plus snowmobile-flagged Maine Trail Finder trails inside the '
-          'planning coverage. Reference only — never implies ATV access.', snow)
+    # Split north/south (by segment centre) so each file stays pushable and
+    # loads faster on phones; the app merges them into one layer.
+    def centre_lat(f):
+        g = f['geometry']
+        lines = [g['coordinates']] if g['type'] == 'LineString' else g['coordinates']
+        lats = [c[1] for line in lines for c in line]
+        return (min(lats) + max(lats)) / 2
+    snow = [f for f in snow if f]
+    write('snowmobile-trails-north.geojson', 'ATV Maps — snowmobile reference trails (north)',
+          'Snowmobile segments centred at/above 45.3N from the Maine statewide '
+          'snowmobile/ITS club layer plus snowmobile-flagged Maine Trail Finder '
+          'trails. Reference only — never implies ATV access.',
+          [f for f in snow if centre_lat(f) >= 45.3])
+    write('snowmobile-trails-south.geojson', 'ATV Maps — snowmobile reference trails (south)',
+          'Snowmobile segments centred below 45.3N from the Maine statewide '
+          'snowmobile/ITS club layer plus snowmobile-flagged Maine Trail Finder '
+          'trails. Reference only — never implies ATV access.',
+          [f for f in snow if centre_lat(f) < 45.3])
     write('shared-trails.geojson', 'ATV Maps — verified shared trails',
           'Trails flagged for BOTH ATV and snowmobile use in Maine Trail Finder '
           'compiled data. Verify current dual-use status before riding.', shared)
@@ -333,8 +343,45 @@ def main():
             _f['properties'].update({'name':'AK-37 junction','route_id':'AK-37','route_refs':['ITS 85','ITS 83'],'destinations':['Madawaska (5 mi)','St. Agatha (5 mi)'],'description':'Field-photographed Dec 30, 2026 at Airport Ave, Madawaska. Sign reads: AK-37, ITS 85 ends, ITS 83 N, ITS 83 S, Madawaska 5, St. Agatha 5. Below it: Now Entering Madawaska Snowmobile Club Trail System.','source':'Northern Maine Snowmobile Trails 2026-2027 junction table; field photo Dec 30, 2026.','verified_date':'2026-12-30','notes':'Snowmobile-reference junction only - not an ATV-access confirmation.'})
     junctions.extend(FIELD_SIGNS)
     write('junctions.geojson', 'ATV Maps — trail junctions',
-          'ITS snowmobile junctions (AK/PT) inside the planning coverage. '
+          'ITS snowmobile junctions (AK/PT) statewide in Maine. '
           'Snowmobile reference only — not ATV-access confirmation.', junctions)
+    # Town/destination reference points: approximate town centres only,
+    # never trailheads or proof of trail access. Existing northern points
+    # keep their original coordinates.
+    TOWNS = [
+        ('fort-kent','Fort Kent',47.259,-68.589),('madawaska','Madawaska',47.343,-68.331),
+        ('st-agatha','St. Agatha',47.239,-68.323),('grand-isle','Grand Isle',47.306,-68.155),
+        ('van-buren','Van Buren',47.165,-67.941),('caribou','Caribou',46.866,-67.992),
+        ('presque-isle','Presque Isle',46.688,-67.993),('ashland','Ashland',46.617,-68.393),
+        ('houlton','Houlton',46.127,-67.830),('island-falls','Island Falls',46.011,-68.270),
+        ('patten','Patten',45.996,-68.452),('millinocket','Millinocket',45.659,-68.698),
+        ('macwahoc','Macwahoc',45.618,-68.263),
+        ('calais','Calais',45.189,-67.279),('machias','Machias',44.715,-67.462),
+        ('ellsworth','Ellsworth',44.543,-68.420),('bar-harbor','Bar Harbor',44.388,-68.204),
+        ('bangor','Bangor',44.802,-68.771),('belfast','Belfast',44.426,-69.006),
+        ('rockland','Rockland',44.104,-69.109),('augusta','Augusta',44.311,-69.780),
+        ('waterville','Waterville',44.552,-69.632),('dover-foxcroft','Dover-Foxcroft',45.185,-69.227),
+        ('greenville','Greenville',45.460,-69.590),('jackman','Jackman',45.632,-70.253),
+        ('rangeley','Rangeley',44.965,-70.643),('farmington','Farmington',44.670,-70.150),
+        ('rumford','Rumford',44.545,-70.546),('bethel','Bethel',44.405,-70.791),
+        ('fryeburg','Fryeburg',44.017,-70.981),('lewiston','Lewiston',44.100,-70.215),
+        ('auburn','Auburn',44.098,-70.232),('brunswick','Brunswick',43.915,-69.965),
+        ('portland','Portland',43.659,-70.257),('biddeford','Biddeford',43.493,-70.453),
+        ('sanford','Sanford',43.439,-70.775),
+    ]
+    towns = [{'type':'Feature','geometry':{'type':'Point','coordinates':[lng,lat]},
+              'properties':{'id':tid,'name':name,'route_id':None,'route_refs':[],
+                'destinations':[],'description':f'{name}, Maine — town reference point.',
+                'access_classification':'town-reference','access_status':'unknown',
+                'seasonal_restrictions':None,'closure_info':None,
+                'source':'Approximate town centre from public place coordinates.',
+                'verified_date':None,
+                'notes':'Reference point only — not a trailhead or confirmed ATV access point.'}}
+             for tid,name,lat,lng in TOWNS]
+    write('towns.geojson','ATV Maps — towns and destinations',
+          'Approximate Maine town centres for orientation and search. '
+          'Not trailheads, parking, or proof of trail access.', towns)
+
 
 if __name__ == '__main__':
     main()

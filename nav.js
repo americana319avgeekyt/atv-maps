@@ -13,13 +13,19 @@ const $ = id => document.getElementById(id);
 
 /* ---------------- routing graph ---------------- */
 const graphCache = {};
+/* Statewide network is ~5,000 segments, so the routing graph is built only
+   for a padded box around origin+destination (retried wider, then statewide,
+   if no connected route is found in the smaller box). */
 function lineParts(geometry) {
   if (geometry.type === 'LineString') return [geometry.coordinates];
   if (geometry.type === 'MultiLineString') return geometry.coordinates;
   return [];
 }
-function buildGraph(mode) {
-  if (graphCache[mode]) return graphCache[mode];
+function buildGraph(mode, bounds) {
+  const cacheKey = mode + '|' + (bounds
+    ? [bounds.minLat, bounds.minLng, bounds.maxLat, bounds.maxLng]
+        .map(v => v.toFixed(2)).join(',') : 'statewide');
+  if (graphCache[cacheKey]) return graphCache[cacheKey];
   const layers = mode === 'atv' ? ['atv', 'shared'] : ['snow', 'shared'];
   /* Club segments cross each other mid-line, so endpoints alone don't
      connect. Node the network: split lines where they intersect, and
@@ -27,6 +33,8 @@ function buildGraph(mode) {
   const lines = [];
   for (const r of records) {
     if (!layers.includes(r.layerId)) continue;
+    if (bounds && (r.center.lat < bounds.minLat || r.center.lat > bounds.maxLat ||
+                   r.center.lng < bounds.minLng || r.center.lng > bounds.maxLng)) continue;
     for (const part of lineParts(r.geometry)) {
       if (part.length < 2) continue;
       lines.push({ pts: part.map(([lng, lat]) => ({ lat, lng })),
@@ -108,7 +116,7 @@ function buildGraph(mode) {
       b.edges.push({ to: a.key, mi, pts: [pts[i], pts[i - 1]], name: line.name, record: line.record });
     }
   });
-  return (graphCache[mode] = { nodes });
+  return (graphCache[cacheKey] = { nodes });
 }
 function nearestNode(graph, latlng, maxMi = 3) {
   let best = null, bestMi = Infinity;
@@ -119,7 +127,32 @@ function nearestNode(graph, latlng, maxMi = 3) {
   return bestMi <= maxMi ? { node: best, mi: bestMi } : null;
 }
 function findRoute(mode, from, to) {
-  const graph = buildGraph(mode);
+  /* Try a padded box around the trip first (fast statewide), then wider,
+     then the whole state. A route found in a small box could in theory miss
+     a shorter detour outside it; the padding (60% of span, min ~0.35°) makes
+     that unlikely, and disconnected results always retry wider. */
+  const spanLat = Math.abs(to.lat - from.lat), spanLng = Math.abs(to.lng - from.lng);
+  const attempts = [1, 2.5, null];
+  let last = null;
+  for (const mult of attempts) {
+    let bounds = null;
+    if (mult) {
+      const padLat = Math.max(0.35, spanLat * 0.6) * mult;
+      const padLng = Math.max(0.45, spanLng * 0.6) * mult;
+      bounds = {
+        minLat: Math.min(from.lat, to.lat) - padLat,
+        maxLat: Math.max(from.lat, to.lat) + padLat,
+        minLng: Math.min(from.lng, to.lng) - padLng,
+        maxLng: Math.max(from.lng, to.lng) + padLng,
+      };
+    }
+    last = findRouteInGraph(buildGraph(mode, bounds), from, to);
+    if (!last.error) return last;
+    if (last.error === 'off-network' && mult === null) return last;
+  }
+  return last;
+}
+function findRouteInGraph(graph, from, to) {
   const start = nearestNode(graph, from), goal = nearestNode(graph, to);
   if (!start || !goal) return { error: 'off-network', start, goal };
   const dist = new Map([[start.node.key, 0]]);
@@ -474,6 +507,7 @@ $('nav-voice').onclick = e => {
   e.currentTarget.setAttribute('aria-pressed', String(nav.voice));
   if (!nav.voice) speechSynthesis?.cancel();
 };
+window.ATVRoute = { findRoute, buildGraph };  // exposed for routing tests
 $('nav-report').onclick = () => {
   const text = `ATV Maps trail report: ${dest?.name || 'route'} — ` +
     `${$('nav-instruction').textContent} (${new Date().toLocaleString()})`;

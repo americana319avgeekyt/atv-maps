@@ -10,11 +10,12 @@ edit, run `node tools/validate-data.mjs` and fix every error.
 | File | Only put a record here when… |
 |---|---|
 | `atv-trails.geojson` | ATV access is **documented** (club/municipal/state/landowner source). |
-| `snowmobile-trails.geojson` | It's a snowmobile route shown for reference. Never implies ATV access. |
+| `snowmobile-trails-north/south.geojson` | It's a snowmobile route shown for reference. Never implies ATV access. |
 | `shared-trails.geojson` | Dual ATV + snowmobile use is **independently verified**. |
 | `junctions.geojson` | A documented junction point/sign (note what the sign actually proves). |
 | `towns.geojson` | Town/destination reference points (not trailheads). |
 | `closures.geojson` | A closure/restriction with a documented source and dates. |
+| `photos.geojson` | Trail View photo pin. Hosted `photo_url` images must be the owner's own photos (or clearly licensed with attribution) — never copied Google Street View imagery. |
 
 ## Properties (every record)
 
@@ -34,6 +35,8 @@ edit, run `node tools/validate-data.mjs` and fix every error.
 | `closure_info` | | Closure details + dates, or `null`. |
 | `verified_date` | | `YYYY-MM-DD` access/status was last confirmed, or `null` = not yet verified. |
 | `notes` | | Anything a rider/editor must not miss. |
+| `photo_url` | photos only ✅ | Relative path to hosted photo, e.g. `assets/photos/ak37-sign-snow.jpg` (max ~1200 px wide JPEG, EXIF stripped). |
+| `photo_date` | photos only | `YYYY-MM-DD` the photo was taken. |
 
 Do **not** add a typed-in distance: the site computes mapped length from the
 geometry itself, so the number can never disagree with the drawn line.

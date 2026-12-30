@@ -9,11 +9,13 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const FILES = {
   atv: 'data/atv-trails.geojson',
-  snow: 'data/snowmobile-trails.geojson',
+  snow_north: 'data/snowmobile-trails-north.geojson',
+  snow_south: 'data/snowmobile-trails-south.geojson',
   shared: 'data/shared-trails.geojson',
   junctions: 'data/junctions.geojson',
   towns: 'data/towns.geojson',
   closures: 'data/closures.geojson',
+  photos: 'data/photos.geojson',
 };
 const REQUIRED = ['id', 'name', 'access_classification', 'source'];
 let errors = 0, warnings = 0, missingVerified = 0;
@@ -27,7 +29,7 @@ function checkCoords(coords, where) {
     if (!(lng >= -180 && lng <= 180 && lat >= -90 && lat <= 90))
       fail(`${where}: coordinate out of range [${lng}, ${lat}] (GeoJSON order is [longitude, latitude])`);
     else if (!(lat > 43 && lat < 48.5 && lng > -71.5 && lng < -66))
-      warn(`${where}: coordinate [${lng}, ${lat}] is outside the Northern Maine planning area — intentional?`);
+      warn(`${where}: coordinate [${lng}, ${lat}] is outside Maine — intentional?`);
   } else coords.forEach(c => checkCoords(c, where));
 }
 
@@ -58,6 +60,8 @@ for (const [layer, file] of Object.entries(FILES)) {
     if (layer === 'shared' && !cls.includes('shared'))
       fail(`${where}: in shared layer but access_classification does not say shared/dual-use verified`);
     if ((layer === 'atv' || layer === 'shared') && !p.verified_date) missingVerified++;
+    if (layer === 'photos' && !p.photo_url)
+      fail(`${where}: Trail View photo record without photo_url`);
     if (layer === 'closures' && !p.closure_info && !p.description)
       warn(`${where}: closure without closure_info/description`);
     if (p.verified_date && !/^\d{4}-\d{2}-\d{2}$/.test(p.verified_date))

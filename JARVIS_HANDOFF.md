@@ -40,3 +40,21 @@ Northern Maine planning coverage. Macwahoc replaces Danforth as the eastern refe
 - Search finds known towns, trails, and junctions.
 - Clicking a feature displays its source and verification status.
 - No unverified snowmobile route is presented as ATV access.
+
+## v3.0 update (Dec 30, 2026) — statewide + Trail View
+- Coverage is now the **whole state of Maine** at Owen's direction ("make it
+  for the whole state, and pull up photos so we can make an street view").
+  `tools/build-data.py` BBOX = (-71.10, 43.00, -66.90, 47.50); it also writes
+  `towns.geojson` (36 approximate centres). Closures/photos files are NOT
+  written by the build — field records there survive rebuilds.
+- Counts: ATV 641 (4,752.7 mi), snowmobile 4,340 (12,817.5 mi), shared 162
+  (270.9 mi), junctions 42 (AK31 joined when coverage widened; AK-39 keeps
+  Owen's 47.33016, -68.32505; AK-37 field-verified Dec 30), towns 36,
+  closures 2 (both cleared Dec 28), Trail View photos 3. Total 5,226.
+- Trail View: `data/photos.geojson` + `assets/photos/` (owner's own photos
+  only). Every details panel also links out to Google Street View pano at the
+  record coordinates. Never scrape/embed Google imagery.
+- Routing graph is scoped to a padded origin/destination box with wider
+  retries (see nav.js `findRoute`); verified routes in README v3.0 section.
+- Junction documentation is still northern-Maine only — say so honestly.
+  Photo coverage is 3 pins near Madawaska until Owen adds more.

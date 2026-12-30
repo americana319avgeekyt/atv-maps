@@ -1,13 +1,14 @@
 'use strict';
-/* ATV Maps — Northern Maine trail mapping (static, GitHub Pages friendly).
+/* ATV Maps — statewide Maine trail mapping (static, GitHub Pages friendly).
    Data integrity rule: nothing is drawn or labelled ATV-legal unless its
    GeoJSON record documents that access. Empty layers stay visibly empty. */
 
-const PLANNING_BOUNDS = L.latLngBounds([45.48, -68.92], [47.46, -67.68]);
+const PLANNING_BOUNDS = L.latLngBounds([43.02, -71.08], [47.47, -66.92]); // whole state of Maine
 const LAYERS = [
   { id: 'atv',       file: 'data/atv-trails.geojson',        label: 'ATV trails',
     sub: 'Documented ATV access only', color: '#497A8B', kindLabel: 'ATV trail' },
-  { id: 'snow',      file: 'data/snowmobile-trails.geojson', label: 'Snowmobile reference trails',
+  { id: 'snow',      files: ['data/snowmobile-trails-north.geojson', 'data/snowmobile-trails-south.geojson'],
+    label: 'Snowmobile reference trails',
     sub: 'Reference only — not ATV access', color: '#1a73e8', kindLabel: 'Snowmobile reference trail' },
   { id: 'shared',    file: 'data/shared-trails.geojson',     label: 'Verified shared trails',
     sub: 'Verified for both ATV & snowmobile', color: '#9334e6', kindLabel: 'Verified shared trail' },
@@ -17,6 +18,8 @@ const LAYERS = [
     sub: 'Approximate town centres', color: '#3c4043', kindLabel: 'Town / destination' },
   { id: 'closures',  file: 'data/closures.geojson',          label: 'Closures & restrictions',
     sub: 'Documented closures only', color: '#e8710a', kindLabel: 'Closure / restriction' },
+  { id: 'photos',    file: 'data/photos.geojson',            label: 'Trail View photos',
+    sub: "Owner's field photos — tap a pin", color: '#f9ab00', kindLabel: 'Trail View photo' },
 ];
 const layerById = Object.fromEntries(LAYERS.map(l => [l.id, l]));
 
@@ -137,6 +140,9 @@ function pointIcon(def, props) {
   if (def.id === 'closures')
     return L.divIcon({ className: '', html: '<div class="closure-x" style="width:24px;height:24px;font-size:14px">✕</div>',
       iconSize: [24, 24], iconAnchor: [12, 12] });
+  if (def.id === 'photos')
+    return L.divIcon({ className: '', html: '<div class="photo-pin" title="Trail View photo">📷</div>',
+      iconSize: [34, 34], iconAnchor: [17, 30] });
   const letter = def.id === 'junctions' ? 'J' : '•';
   return L.divIcon({ className: '',
     html: `<div class="pin" style="width:28px;height:28px;background:${def.color};font-size:13px"><span>${letter}</span></div>`,
@@ -156,6 +162,7 @@ function addFeature(def, feature, index) {
       Array.isArray(props.aliases) ? props.aliases.join(' ') : props.aliases,
       def.label, def.kindLabel].filter(Boolean).join(' ').toLowerCase(),
   };
+  record.searchSquash = record.searchText.replace(/[^a-z0-9]/g, '');
 
   let layer;
   if (feature.geometry.type === 'Point') {
@@ -170,10 +177,14 @@ function addFeature(def, feature, index) {
     layer = L.geoJSON(feature, { style: () => lineStyle(def, props) });
     lineLayers.push({ layer, def, props });
   }
-  layer.bindPopup(`<strong>${esc(record.name)}</strong><br>${esc(def.kindLabel)}` +
-    (props.access_classification ? `<br><small>${esc(titleCase(props.access_classification))}</small>` : '') +
-    `<br><button class="popup-btn" data-details="${esc(id)}">View details</button>`);
-  layer.on('click', () => selectRecord(id, { fly: false, openPanel: true }));
+  if (def.id === 'photos') {
+    layer.on('click', () => openTrailView(id));
+  } else {
+    layer.bindPopup(`<strong>${esc(record.name)}</strong><br>${esc(def.kindLabel)}` +
+      (props.access_classification ? `<br><small>${esc(titleCase(props.access_classification))}</small>` : '') +
+      `<br><button class="popup-btn" data-details="${esc(id)}">View details</button>`);
+    layer.on('click', () => selectRecord(id, { fly: false, openPanel: true }));
+  }
   layer.addTo(groups[def.id]);
   record.layer = layer;
   records.push(record);
@@ -205,6 +216,8 @@ function renderDetails(record) {
   const p = record.props, def = record.def;
   const dests = Array.isArray(p.destinations) ? p.destinations.join(' · ') : p.destinations;
   const refs = Array.isArray(p.route_refs) ? p.route_refs.join(' · ') : p.route_refs;
+  const streetView = 'https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=' +
+    `${record.center.lat},${record.center.lng}`;
   const directions = 'https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=' +
     (userLatLng ? `${userLatLng.lat}%2C${userLatLng.lng}%3B` : '') +
     `${record.center.lat}%2C${record.center.lng}`;
@@ -229,13 +242,17 @@ function renderDetails(record) {
     </dl>
     <div class="detail-actions">
       <button class="primary" id="trail-directions" type="button">➤ Directions</button>
+      ${p.photo_url ? '<button id="open-trail-view" type="button">📷 Trail View</button>' : ''}
+      <a href="${streetView}" target="_blank" rel="noopener">Open Street View (Google)</a>
       <a href="${directions}" target="_blank" rel="noopener">Road directions</a>
       <button id="copy-coords" type="button">Copy coordinates</button>
       <button id="copy-link" type="button">Copy link</button>
     </div>
-    <p class="fine-print">Road directions are for getting to this point by road — they are not trail routing and do not confirm trail access.</p>`;
+    <p class="fine-print">Road directions are for getting to this point by road — they are not trail routing and do not confirm trail access.
+      Street View opens Google Maps at these coordinates (road crossings and nearby roads; most trails have no Google coverage).</p>`;
   $('details').hidden = false;
   $('trail-directions')?.addEventListener('click', () => window.openDirections?.(record));
+  $('open-trail-view')?.addEventListener('click', () => openTrailView(record.id));
   $('copy-coords').addEventListener('click', () =>
     copyText(`${record.center.lat.toFixed(5)}, ${record.center.lng.toFixed(5)}`, 'Coordinates copied.'));
   $('copy-link').addEventListener('click', () =>
@@ -303,7 +320,8 @@ function renderLayerList(counts, failed) {
 }
 const browseGroup = r => r.layerId === 'towns' ? 'towns'
   : r.layerId === 'junctions' ? 'junctions'
-  : r.layerId === 'closures' ? 'closures' : 'trails';
+  : r.layerId === 'closures' ? 'closures'
+  : r.layerId === 'photos' ? 'photos' : 'trails';
 function renderBrowse() {
   const items = records
     .filter(r => browseFilter === 'all' || browseGroup(r) === browseFilter)
@@ -345,7 +363,7 @@ function searchRecords(q) {
         squash(r.props.id) === qSquash || squash(r.props.route_id) === qSquash) return 0;
     if (name.startsWith(q)) return 1;
     if (name.includes(q)) return 2;
-    return r.searchText.includes(q) || squash(r.searchText).includes(qSquash) ? 3 : 99;
+    return r.searchText.includes(q) || (qSquash && r.searchSquash.includes(qSquash)) ? 3 : 99;
   };
   return records.map(r => [score(r), r]).filter(([s]) => s < 99)
     .sort((a, b) => a[0] - b[0] || a[1].name.localeCompare(b[1].name))
@@ -465,15 +483,19 @@ map.on('click', e => { if (measuring) { measurePoints.push(e.latlng); renderMeas
 
 /* ---------------- data loading ---------------- */
 async function loadLayer(def) {
-  const res = await fetch(def.file, { cache: 'no-cache' });
-  if (!res.ok) throw new Error(`${def.file} returned HTTP ${res.status}`);
-  const data = await res.json();
-  if (!data || data.type !== 'FeatureCollection' || !Array.isArray(data.features))
-    throw new Error(`${def.file} is not a valid GeoJSON FeatureCollection`);
-  data.features.forEach((f, i) => {
-    if (f && f.geometry) addFeature(def, f, i);
-  });
-  return data.features.length;
+  let total = 0;
+  for (const file of def.files || [def.file]) {
+    const res = await fetch(file, { cache: 'no-cache' });
+    if (!res.ok) throw new Error(`${file} returned HTTP ${res.status}`);
+    const data = await res.json();
+    if (!data || data.type !== 'FeatureCollection' || !Array.isArray(data.features))
+      throw new Error(`${file} is not a valid GeoJSON FeatureCollection`);
+    data.features.forEach((f, i) => {
+      if (f && f.geometry) addFeature(def, f, total + i);
+    });
+    total += data.features.length;
+  }
+  return total;
 }
 async function loadData() {
   const status = $('data-status');
@@ -536,7 +558,7 @@ function renderNetworkStats() {
     `<strong>${fmt(layerMiles('atv'))} mi</strong> ATV · ` +
     `<strong>${fmt(layerMiles('snow'))} mi</strong> snowmobile · ` +
     `<strong>${fmt(layerMiles('shared'))} mi</strong> shared<br>` +
-    `<span>${records.length.toLocaleString()} documented records in coverage</span>`;
+    `<span>${records.length.toLocaleString()} documented records statewide</span>`;
   for (const def of LAYERS) {
     const row = $(`layer-${def.id}`)?.closest('.layer-row');
     const badge = row?.querySelector('.layer-count');
@@ -574,7 +596,56 @@ function addRouteShields() {
   }
 }
 
+/* ---------------- Trail View (street-view-style photo viewer) ----------------
+   Hosted photos are the site owner's own field photos. Google Street View is
+   only linked out to from the details panel — never copied or embedded. */
+let trailViewList = [], trailViewIdx = 0;
+function openTrailView(id) {
+  trailViewList = records.filter(r => r.layerId === 'photos' && r.props.photo_url)
+    .sort((a, b) => a.name.localeCompare(b.name));
+  trailViewIdx = Math.max(0, trailViewList.findIndex(r => r.id === id));
+  if (!trailViewList.length) return;
+  renderTrailView();
+  $('trail-view').hidden = false;
+  document.body.classList.add('trail-view-open');
+  $('trail-view-close').focus();
+}
+function renderTrailView() {
+  const r = trailViewList[trailViewIdx];
+  if (!r) return;
+  const img = $('trail-view-img');
+  img.src = r.props.photo_url;
+  img.alt = r.name;
+  $('trail-view-title').textContent = r.name;
+  $('trail-view-sub').textContent =
+    `${r.center.lat.toFixed(5)}, ${r.center.lng.toFixed(5)}` +
+    (r.props.photo_date ? ` · ${r.props.photo_date}` : '') +
+    ` · photo ${trailViewIdx + 1} of ${trailViewList.length} · owner's field photo`;
+  const multi = trailViewList.length > 1;
+  $('trail-view-prev').hidden = !multi;
+  $('trail-view-next').hidden = !multi;
+}
+function stepTrailView(d) {
+  if (!trailViewList.length) return;
+  trailViewIdx = (trailViewIdx + d + trailViewList.length) % trailViewList.length;
+  renderTrailView();
+}
+function closeTrailView() {
+  $('trail-view').hidden = true;
+  document.body.classList.remove('trail-view-open');
+  $('trail-view-img').removeAttribute('src');
+}
+$('trail-view-close').addEventListener('click', closeTrailView);
+$('trail-view-prev').addEventListener('click', () => stepTrailView(-1));
+$('trail-view-next').addEventListener('click', () => stepTrailView(1));
+document.addEventListener('keydown', e => {
+  if ($('trail-view').hidden) return;
+  if (e.key === 'Escape') closeTrailView();
+  if (e.key === 'ArrowLeft') stepTrailView(-1);
+  if (e.key === 'ArrowRight') stepTrailView(1);
+});
+
 /* Shared surface for nav.js (directions + turn-by-turn navigation). */
-window.ATV = { map, records, recordById, searchRecords, selectRecord, toast, esc,
+window.ATV = { map, records, recordById, searchRecords, selectRecord, openTrailView, toast, esc,
   haversineMi, get userLatLng() { return userLatLng; },
   setUserLatLng(ll) { userLatLng = ll; } };

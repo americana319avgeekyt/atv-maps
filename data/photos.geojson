@@ -1,0 +1,99 @@
+{
+ "type": "FeatureCollection",
+ "name": "ATV Maps \u2014 Trail View photos",
+ "description": "Street-view-style trail photos supplied by the ATV Maps owner. Hosted photos are the owner's own; no Google Street View imagery is copied.",
+ "generated": "2026-12-30",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.316603,
+     47.290089
+    ]
+   },
+   "properties": {
+    "id": "PHOTO-AK37-SIGN",
+    "name": "AK-37 sign in the snow \u2014 Madawaska",
+    "route_id": "AK-37",
+    "route_refs": [
+     "ITS 85",
+     "ITS 83"
+    ],
+    "destinations": [
+     "Madawaska",
+     "St. Agatha"
+    ],
+    "description": "Now Entering Madawaska Snowmobile Club Trail System sign at AK-37 (ITS 85 ends, ITS 83 N/S; Madawaska 5, St. Agatha 5), snow-covered, with a Gas-Oil-Convenience sign beside it.",
+    "access_classification": "photo-reference",
+    "access_status": "unknown",
+    "seasonal_restrictions": "Winter snowmobile junction \u2014 ATV access not implied.",
+    "closure_info": null,
+    "source": "Field photo supplied by the ATV Maps owner, Dec 30, 2026.",
+    "verified_date": "2026-12-30",
+    "notes": "Trail View photo pin. Photo by the ATV Maps owner.",
+    "photo_url": "assets/photos/ak37-sign-snow.jpg",
+    "photo_date": "2026-12-30"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.27597,
+     47.29919
+    ]
+   },
+   "properties": {
+    "id": "PHOTO-ITS81-TREE-WINCH",
+    "name": "Winching the tree off ITS 81",
+    "route_id": "ITS 81",
+    "route_refs": [
+     "ITS 81"
+    ],
+    "destinations": [],
+    "description": "Fallen tree blocking ITS 81 being winched clear, Dec 28, 2026. Access was restored the same day (see the cleared closure record).",
+    "access_classification": "photo-reference",
+    "access_status": "cleared",
+    "seasonal_restrictions": null,
+    "closure_info": "Tree blocked the trail Dec 28, 2026; cleared the same day.",
+    "source": "Still frame from field video supplied by the ATV Maps owner, Dec 28, 2026.",
+    "verified_date": "2026-12-28",
+    "notes": "Trail View photo pin. Photo by the ATV Maps owner.",
+    "photo_url": "assets/photos/its81-tree-winch.jpg",
+    "photo_date": "2026-12-28"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -68.27014,
+     47.30817
+    ]
+   },
+   "properties": {
+    "id": "PHOTO-ITS81-TREE2",
+    "name": "Second tree moved near ITS 81",
+    "route_id": "ITS 81",
+    "route_refs": [
+     "ITS 81"
+    ],
+    "destinations": [],
+    "description": "Second tree/brush blocking passage near a gate about 0.7 mi beyond the first ITS 81 tree; moved out of the way Dec 28, 2026.",
+    "access_classification": "photo-reference",
+    "access_status": "cleared",
+    "seasonal_restrictions": null,
+    "closure_info": "Blocked and cleared Dec 28, 2026.",
+    "source": "Still frame from field video supplied by the ATV Maps owner, Dec 28, 2026.",
+    "verified_date": "2026-12-28",
+    "notes": "Trail View photo pin. Photo by the ATV Maps owner.",
+    "photo_url": "assets/photos/its81-tree2.jpg",
+    "photo_date": "2026-12-28"
+   }
+  }
+ ]
+}

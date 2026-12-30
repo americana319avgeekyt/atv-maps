@@ -1,12 +1,53 @@
-# ATV Maps — Northern Maine Trails
+# ATV Maps — Maine Trails (statewide, v3.0)
 
-A polished, Google Maps–inspired (original branding, no Google assets) regional
-trail-mapping website for Northern Maine. Static site: HTML, CSS, vanilla
+A polished, Google Maps–inspired (original branding, no Google assets)
+trail-mapping website for the **whole state of Maine** (v3.0, Dec 30, 2026;
+v2 covered Northern Maine only). Static site: HTML, CSS, vanilla
 JavaScript, [Leaflet](https://leafletjs.com/) 1.9.4, OpenStreetMap standard
 tiles, Esri World Imagery satellite tiles, and GeoJSON trail data. No backend,
 no build step — it runs as-is on GitHub Pages.
 
-## Planning coverage
+## v3.0 statewide + Trail View (Dec 30, 2026)
+
+- **Coverage: whole state of Maine** (bbox -71.10, 43.00 to -66.90, 47.50).
+  Same public statewide ArcGIS layers, now unclipped by region; ~8 m
+  simplification kept (total GeoJSON ≈ 7.3 MB; snowmobile layer split into
+  north/south files merged by the app, for push size and phone loading).
+- **Trail View**: street-view-style photo pins (📷 layer + chip). Hosted photos
+  are the site owner's own field photos in `assets/photos/`
+  (`data/photos.geojson`): AK-37 sign in snow (Dec 30, 2026) and still frames
+  from the two Dec 28, 2026 ITS 81 tree-clearing videos. Tap a pin for a
+  full-screen viewer with caption and prev/next. Photo coverage is sparse
+  (northern Maine) until more field photos are added.
+- **Open Street View (Google)** link on every record's details panel opens
+  Google Maps pano at that record's coordinates — link-out only; no Google
+  imagery is copied or embedded. Most trails have no Google coverage; expect
+  road crossings/nearby roads.
+- **Routing** graph is built for a padded box around origin+destination
+  (retried wider, then statewide) so directions stay fast with ~5,000
+  segments. Verified in Node against the real `nav.js`: Madawaska→Caribou
+  snowmobile 46.1 mi, Presque Isle→Houlton ATV 50.8 mi, Millinocket→Greenville
+  snowmobile 75.4 mi; Fort Kent→Houlton snowmobile still honestly reports no
+  connected documented route (gap in state data).
+- Junction signs remain **northern Maine only** (AK/PT table + field signs,
+  42 records incl. AK31, now inside coverage). No southern junction dataset
+  has been documented yet — none was invented.
+
+| Layer (v3.0 statewide) | Records | Mapped miles |
+|---|---:|---:|
+| ATV trails | 641 | 4,752.7 |
+| Snowmobile reference | 4,340 | 12,817.5 |
+| Verified shared | 162 | 270.9 |
+| Junctions (AK/PT + field sign) | 42 | — |
+| Towns | 36 | — |
+| Closures (both cleared Dec 28) | 2 | — |
+| Trail View photos | 3 | — |
+
+Total: 5,226 documented records. Shared miles overlap the ATV/snowmobile
+networks conceptually — do not add layer miles into a unique-network total.
+650 ATV/shared records have no per-segment verified date (validator warning).
+
+## Planning coverage (v2, historical)
 
 Northern Maine, with reference points **Fort Kent** (north), **Macwahoc**
 (east — replaces Danforth), **Millinocket** (west), and the **Houlton** region
