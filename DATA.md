@@ -35,7 +35,7 @@ edit, run `node tools/validate-data.mjs` and fix every error.
 | `closure_info` | | Closure details + dates, or `null`. |
 | `verified_date` | | `YYYY-MM-DD` access/status was last confirmed, or `null` = not yet verified. |
 | `notes` | | Anything a rider/editor must not miss. |
-| `photo_url` | photos only ✅ | Relative path to hosted photo, e.g. `assets/photos/ak37-sign-snow.jpg` (max ~1200 px wide JPEG, EXIF stripped). |
+| `photo_url` | photos only ✅ | Relative path to hosted photo, e.g. `assets/photos/ak37-sign-snow.svg` (JPEG embedded in SVG so the text-only GitHub push tool can publish it; max ~1200 px wide, EXIF stripped). |
 | `photo_date` | photos only | `YYYY-MM-DD` the photo was taken. |
 
 Do **not** add a typed-in distance: the site computes mapped length from the
